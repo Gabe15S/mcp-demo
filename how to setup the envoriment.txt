@@ -1,0 +1,14 @@
+# Baixa o arquivo compactado
+Invoke-WebRequest -Uri "https://play.instruqt.com/assets/tracks/4lktcd6ljjr5/792fb150f36f6c2f6ad63ca58d9a4e23/assets/mcp-demo.tar.gz" -OutFile "mcp-demo.tar.gz"
+
+# Extrai o arquivo tar.gz
+tar -xzvf mcp-demo.tar.gz
+
+# Entra na pasta do projeto
+cd mcp-demo
+
+# Verifica se os arquivos pyproject.toml e a pasta weather_server estão aí
+dir
+
+# Instala o projeto local em modo editável (-e)
+pip install -e .

@@ -1,0 +1,28 @@
+FastMCP Foundations
+Build MCP servers in Python with FastMCP. Give AI assistants the tools they need to interact with your systems.
+
+The Model Context Protocol (MCP) is how AI assistants connect to the real world. FastMCP makes building those connections simple with a Pythonic, decorator-based approach. In this track, you'll learn to create MCP servers that expose tools, resources, and prompts to any MCP-compatible client. No boilerplate, no complexity, just Python code that extends what AI can do.
+
+
+Introduction to MCP
+The Model Context Protocol (MCP) is often described as "the USB-C port for AI": a standardized way to connect Large Language Models (LLMs) to external tools and data sources.
+
+What is MCP?
+
+MCP provides a uniform interface that lets LLMs interact with:
+
+Resources: Data sources that can be loaded into the LLM's context (like GET endpoints)
+Tools: Functions that execute code or produce side effects (like POST endpoints)
+Prompts: Reusable templates for LLM interactions
+Think of MCP as an API specifically designed for LLM interactions. Instead of building custom integrations for each LLM client, MCP servers work with any MCP-compatible client (Cursor, Claude Code, ChatGPT, or custom applications).
+
+Why MCP Matters
+
+Before MCP, connecting LLMs to your data and tools required custom integrations for each platform. MCP standardizes this process, making it possible to:
+
+Build once, use everywhere
+Connect LLMs to your existing APIs and databases
+Create reusable tools that work across different AI platforms
+Maintain security and access control in one place
+
+

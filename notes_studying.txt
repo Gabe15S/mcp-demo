@@ -1,0 +1,22 @@
+run server: python .\weather_server\server.py
+
+
+
+How the Tools Work
+
+Each tool is just a Python function with the @mcp.tool decorator:
+
+python
+
+copy
+@mcp.tool
+def get_weather_forecast(location: str, days_ahead: int = 7) -> str:
+    """Get weather forecast for a location up to 16 days ahead.
+
+    Args:
+        location: City name (e.g., "San Francisco" or "London, UK")
+        days_ahead: Number of days to forecast (1-16, default: 7)
+    """
+The docstring becomes the tool description that LLMs see. Type hints tell FastMCP what parameters to expect. That's it.
+
+When an LLM calls the tool, your function runs and returns a string. FastMCP handles all the protocol stuff.
